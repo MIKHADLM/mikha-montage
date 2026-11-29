@@ -4,6 +4,7 @@
 Usage (depuis MONTAGE/remotion) :
   python3 scripts/rendre.py <N> <nom>_vNN [--sortie <fichier.mp4>] [-- <options remotion>]
   ex. python3 scripts/rendre.py 5 SpaceJam_v05
+  test d'un autre plan (ex. style 2) : --plan plan_style2.json (fichier de public/v<N>/)
 
 Pourquoi : l'AAC encodé par Remotion arrive 42,7 ms (2048 échantillons) après l'image. Remotion
 encode le son en flux ADTS (`-f adts`), qui ne garde pas le délai d'amorçage de l'encodeur : le MP4
@@ -22,6 +23,7 @@ Ensuite : scripts/verifier_livraison.py sur l'export (obligatoire avant de livre
 
 import argparse
 import filecmp
+import json
 import shutil
 import subprocess
 import sys
@@ -40,6 +42,8 @@ p = argparse.ArgumentParser()
 p.add_argument("numero", help="numéro de la vidéo (dossier a_monter/<N>, données public/v<N>)")
 p.add_argument("nom", help="nom de la version, ex. SpaceJam_v05")
 p.add_argument("--sortie", help="autre fichier de sortie (test)")
+p.add_argument("--plan", default="plan.json",
+               help="autre plan dans public/v<N>/ (test, ex. plan_style2.json), plan.json par défaut")
 a = p.parse_args(argv)
 
 video = f"v{a.numero}"
@@ -48,7 +52,7 @@ sortie = Path(a.sortie).resolve() if a.sortie else dossier / "export" / f"{a.nom
 sortie.parent.mkdir(parents=True, exist_ok=True)
 image = sortie.with_name(f".rendu_{sortie.stem}_image.mp4")
 son = sortie.with_name(f".rendu_{sortie.stem}_son.wav")
-props = f'{{"video":"{video}"}}'
+props = json.dumps({"video": video, **({"plan": a.plan} if a.plan != "plan.json" else {})})
 
 
 def lancer(*args):
@@ -70,9 +74,10 @@ lancer(sys.executable, SCRIPTS / "finaliser_son.py", sortie)
 public = REMOTION / "public" / video
 for f in ("decoupage", "plan"):
     copie = sortie.with_name(f"{sortie.stem}_{f}.json")
-    shutil.copy2(public / f"{f}.json", copie)
-    source = dossier / ("plan.json" if f == "plan" else "transcription/decoupage.json")
-    if source.exists() and not filecmp.cmp(source, public / f"{f}.json", shallow=False):
+    rendu = public / (a.plan if f == "plan" else f"{f}.json")
+    shutil.copy2(rendu, copie)
+    source = dossier / (a.plan if f == "plan" else "transcription/decoupage.json")
+    if source.exists() and not filecmp.cmp(source, rendu, shallow=False):
         print(f"ATTENTION : public/{video}/{f}.json diffère de {source.relative_to(MONTAGE)} : "
               "relancer preparer_medias.py --donnees puis rendre à nouveau ?")
 print(f"\n{sortie}\nÀ faire maintenant : python3 scripts/verifier_livraison.py {sortie}")

@@ -257,6 +257,23 @@ fond rouge grainé. Seulement pour une vidéo dont `plan.json` porte `"da": "rou
 Michaël (vidéo pilote) ; tant qu'il ne l'a pas validée, la charte jaune reste la règle. Format et
 rendu : `references/chaine-technique.md` (§5, « DA rouge ») ; décisions : `DA MIKHA/DECISIONS.md`.
 
+## Style 2 « bloc justifié » (validé par Michaël le 2026-11-29)
+
+- **Quand :** seulement si Michaël le demande pour une vidéo (« style 2 ») ; sinon style 1 (charte
+  ou DA rouge), qui reste le défaut. Pour un face cam brut, ambiance clip, sans illustration.
+- **Activer :** `"style": 2` dans `plan.json` (rien d'autre n'est lu : accroche, cadrages,
+  séquences et sons sont ignorés). Rendu habituel : `python3 scripts/rendre.py <N> <nom>_v01`.
+- **Réglages (exemple v05) :** face cam seul, aucun zoom, bruitage, musique ni titre ; image -14 % ;
+  sous-titres tout en minuscules sans ponctuation, Roboto Condensed Light 140 px, approche -12 px,
+  blanc cassé `#F5F5F5` ; bloc de 4 lignes au plus (une phrase par bloc, coupures à la largeur),
+  x 130 → 950, haut à 230 px (zone sûre), justifié des deux côtés sauf la dernière ligne ; chaque
+  mot apparaît à sa place finale en coupe sèche à son début ; le bloc disparaît 0,7 s après son
+  dernier mot ou au bloc suivant ; texture encre (halo léger, grain, bords qui bavent).
+- **Où :** `remotion/src/style2/` (valeurs : `tokens.ts`) ; prototype et planches :
+  `apprentissage/style-2/` ; test : `a_monter/6/plan_style2.json` (`--plan plan_style2.json`).
+- **Contrôles :** `verifier_livraison.py` compte encore les groupes de sous-titres du style 1 :
+  regarder l'entrée des mots image par image sur la planche.
+
 ## Motion design
 
 Quand un propos gagnerait à être illustré et qu'aucune photo ne convient : chercher d'abord dans

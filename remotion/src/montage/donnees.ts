@@ -36,6 +36,10 @@ export type MotsMontage = { mots: MotSource[] };
 export type Ancre = string;
 
 export type Plan = {
+  // Style de montage : 1 (défaut : charte ou DA rouge, selon `da`) ou 2 (« bloc justifié », validé le
+  // 2026-11-29 : face cam seul, sous-titres en bloc justifié, texture encre ; src/style2). En style 2,
+  // accroche, cadrages, séquences et sons sont ignorés (ni hook, ni zoom, ni bruitage, ni musique).
+  style?: 1 | 2;
   // Direction artistique : "charte" (jaune et Gilroy, par défaut : vidéos 1 à 3) ou "rouge" (nouvelle
   // DA, DA MIKHA/DECISIONS.md : titre en bloc derrière la tête, Thunder, fond rouge grainé)
   da?: "charte" | "rouge";
@@ -209,6 +213,25 @@ export const creerMontage = ({
     groupes.push({ debut: d, fin: f, texte: ms.map((m) => m.texte).join(" ") });
   });
 
+  if (plan.style === 2) {
+    return {
+      style: 2 as const,
+      clicVolume: 0,
+      rouge: false,
+      fps,
+      duree,
+      segments,
+      mots,
+      groupes,
+      accroche: null,
+      cadrages: [],
+      sequences: [] as never[],
+      masques: [],
+      debut,
+      fin,
+    };
+  }
+
   const rouge = plan.da === "rouge";
   if (plan.accroche && rouge && !plan.accroche.titre) {
     throw new Error("DA rouge : accroche.titre manque dans plan.json");
@@ -304,6 +327,7 @@ export const creerMontage = ({
   });
 
   return {
+    style: 1 as const,
     clicVolume: 10 ** ((plan.sons?.clicDb ?? -4) / 20), // -4 dB par défaut (SON.md, validé le 2026-11-03)
     rouge,
     fps,

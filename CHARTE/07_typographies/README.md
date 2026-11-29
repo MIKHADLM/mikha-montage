@@ -18,6 +18,12 @@ Tailles et règles : `02_design/DESIGN.md` (section 2) et `03_motion/SOUS-TITRES
 
 Les trois fichiers contiennent les caractères du français (accents, `œ`, `’`, `€`, guillemets) et les chiffres : testé le 2026-09-30.
 
+## Style 2 « bloc justifié » (validé le 2026-11-29)
+
+| Fichier | Rôle |
+|---|---|
+| `RobotoCondensed/RobotoCondensed-VariableFont_wght.ttf` | Sous-titres du style 2 seulement (Light 300, 140 px, approche -12 px, `#F5F5F5`) : `.claude/skills/montage-facecam/SKILL.md`, « Style 2 » |
+
 ## Police abandonnée
 
 | Fichier | Statut |
@@ -32,6 +38,7 @@ Les trois fichiers contiennent les caractères du français (accents, `œ`, `’
 | Gilroy ExtraBold | Licence détenue par Michaël (confirmé le 2026-09-30) |
 | Gilroy Medium Italic | Licence détenue par Michaël (confirmé le 2026-09-30) |
 | Permanent Marker | Apache License 2.0 (indiquée dans le fichier) ; abandonnée |
+| Roboto Condensed (variable, 100 à 900) | Licence libre Google Fonts (Apache 2.0 indiquée dans le fichier ; Copyright 2011 Google) ; style 2 seulement |
 
 Toute **nouvelle** police déposée ici doit être accompagnée de sa licence.
 

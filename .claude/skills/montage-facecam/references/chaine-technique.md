@@ -188,6 +188,19 @@ Rendu, tout seul :
 - **Polices :** `DA MIKHA/polices/` (copiées par `preparer_medias.py`). **Thunder : licence
   « personal use only » dans le fichier, licence commerciale [À COMPLÉTER]** (`DA MIKHA/polices/README.md`).
 
+### Style 2 « bloc justifié » (validé le 2026-11-29, `"style": 2`)
+
+`plan.json` = `{ "style": 2 }` suffit : la composition rend `src/style2/MontageStyle2.tsx` (face cam
+coupé selon le découpage, image × 0,86, grain), sous-titres `src/style2/SousTitresBloc.tsx`. Valeurs
+dans `src/style2/tokens.ts` (reprises de `apprentissage/style-2/style2_v05.py`). Texture en filtres
+SVG déterministes : flou 2,6 des lettres, seuil 0,42 ± bruit fixe (`feTurbulence`, variation 0,18),
+halo flou 7 à 35 %, grain retiré à chaque image (graine = numéro d'image). `ENCRE.calageSvg` et
+`ENCRE.compression` recalent le rendu Chrome sur le prototype Pillow (même graisse, compression JPEG
+locale imitée par un flou) : ne pas les toucher sans comparer à l'exemple v05
+(`apprentissage/style-2/planches/`). Police : `CHARTE/07_typographies/RobotoCondensed/`.
+Tester un autre plan sans toucher `plan.json` : prop `plan` (`--props='{"video":"v6","plan":"plan_style2.json"}'`)
+ou `rendre.py … --plan plan_style2.json`.
+
 ## 6. Ce que la composition `Montage` fait toute seule
 
 - Bords de séquence : recalés sur la coupe voisine s'ils en sont à moins de 5 images (pas d'image isolée).

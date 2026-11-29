@@ -59,10 +59,16 @@ import {
 } from "../da/rouge/SousTitresRouge";
 import { TexteEscalier } from "../da/rouge/TexteEscalier";
 import { TitreBlocAccroche } from "../da/rouge/TitreBlocAccroche";
+import { MontageStyle2 } from "../style2/MontageStyle2";
 import { creerMontage, type DonneesMontage, type Montage } from "./donnees";
 import { bruitages } from "./sons";
 
-export type PropsMontage = { video: string; donnees?: DonneesMontage };
+// plan : autre fichier de plan dans public/<video>/ (test, ex. "plan_style2.json"), plan.json sinon
+export type PropsMontage = {
+  video: string;
+  plan?: string;
+  donnees?: DonneesMontage;
+};
 
 export const calculerMontage: CalculateMetadataFunction<PropsMontage> = async ({
   props,
@@ -72,7 +78,7 @@ export const calculerMontage: CalculateMetadataFunction<PropsMontage> = async ({
   const [decoupage, mots, plan] = await Promise.all([
     lire("decoupage.json"),
     lire("mots_montage.json"),
-    lire("plan.json"),
+    lire(props.plan ?? "plan.json"),
   ]);
   return {
     durationInFrames: decoupage.dureeMontageFrames,
@@ -242,6 +248,7 @@ export const MontageFacecam: React.FC<PropsMontage> = ({ video, donnees }) => {
     );
   }
   const M = creerMontage(donnees);
+  if (M.style === 2) return <MontageStyle2 M={M} video={video} />;
   const { accroche } = M;
 
   // Sous-titres : masqués pendant le hook, les séquences produit et les passages demandés ;
