@@ -1,0 +1,27 @@
+{
+ "_comment": "Test style 2 sur la vidéo 7 (test étalonnage Claude, rush 1400x960 recadré en 9:16 centré sur le visage = rush_9x16.mp4). Vidéo gardée entière, aucune coupe (test de sous-titres). Texte relu = reconnaissance whisper (Smils : orthographe à confirmer).",
+ "rush": "rush_9x16.mp4",
+ "fps": 30,
+ "margeS": 0.08,
+ "silence": {
+  "seuilDb": -40,
+  "dureeMinS": 0.3
+ },
+ "blocsParPhrase": true,
+ "sousTitres": {
+  "police": "CHARTE/07_typographies/Gilroy/Gilroy-ExtraBold.ttf",
+  "taillePx": 75,
+  "largeurMaxPx": 880,
+  "motsMax": 3
+ },
+ "phrases": [
+  {
+   "id": "P1",
+   "morceaux": [
+    "c00"
+   ],
+   "texte": "Je suis le genre de gars qui aspire à toujours plus de sérénité, et | s'il y a bien un projet qui m'accompagne en ce moment, c'est Far Away de Smils. C'est un petit EP 5 titres de 11 minutes qui s'écoute tout seul. Et moi je vais pas mentir, il me met bien. De toute façon c'est simple, en ce moment il tourne en boucle dans mon appart. C'est un petit EP parfait pour ce début d'hiver. Il y a un mood tout doux. Et ça du premier jusqu'au dernier son, et comme il le dit lui-même. Et pour le coup c'est vraiment réussi, que ce soit la production, les thèmes abordés, ou encore son interprétation. Tout va dans ce sens. J'ai cherché un peu sur les réseaux et j'ai vu personne en parler, pourtant c'est un projet qui mérite d'être écouté, je pense que vous allez me dire merci les frères. Je vous laisse un petit extrait en espérant vous avoir donné envie, let's go. Je suis pas du genre collant, tu sais j'ai besoin d'mon air. Tu sais j'ai besoin d'mon oxygène. Tu sais j'ai besoin d'mon air. J'me prends plus la tête, j'ai arrêté les questions."
+  }
+ ],
+ "coupes": {}
+}

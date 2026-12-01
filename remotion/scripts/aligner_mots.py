@@ -42,6 +42,8 @@ ECART_MAX_BORD_S = 0.4                      # au-delà, l'aligneur s'est trompé
 p = argparse.ArgumentParser()
 p.add_argument("video")
 p.add_argument("-o", "--sortie")
+p.add_argument("--ecart-max", type=float, default=None,
+               help="écart maximal (s) entre les bords alignés et la prise, 0,4 par défaut ; à relever si la prise garde une fin de musique ou de bruit")
 p.add_argument("--phrases", help="phrases à aligner, ex. P3,P5 (toutes par défaut)")
 a = p.parse_args()
 
@@ -144,7 +146,8 @@ for entree in plan:
             pm["raison"] = erreur_generale or (res or {}).get("erreur", "pas de résultat")
             continue
         mots = res["mots"]
-        if abs(mots[0]["debutS"] - bornes[0]) > ECART_MAX_BORD_S or abs(mots[-1]["finS"] - bornes[1]) > ECART_MAX_BORD_S:
+        ecart_max = a.ecart_max if a.ecart_max is not None else ECART_MAX_BORD_S
+        if abs(mots[0]["debutS"] - bornes[0]) > ecart_max or abs(mots[-1]["finS"] - bornes[1]) > ecart_max:
             pm["raison"] = (f"bords {mots[0]['debutS']:.2f}–{mots[-1]['finS']:.2f} s loin de la prise "
                             f"{bornes[0]:.2f}–{bornes[1]:.2f} s (texte qui ne correspond pas ?)")
             continue

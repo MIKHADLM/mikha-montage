@@ -1,0 +1,1423 @@
+{
+ "_comment": "Temps des mots par l'aligneur (Qwen3-ForcedAligner), en temps rush, prise par prise. Généré par remotion/scripts/aligner_mots.py depuis choix.json ; lu par decouper_transcription.py (repli sur whisper pour une prise en échec ou périmée). whisper*S = temps de whisper pour comparaison. Vidéo 7 : alignement par 4 fenêtres (voix 0-5 s, 16-29 s, 33-47,6 s ; extrait chanté 55,7-70,9 s) car des extraits musicaux non sous-titrés (5-16 s, 29-33 s, 47-55 s) font dériver l'aligneur sur la prise entière. Vidéo 7 : alignement par 4 fenêtres (voix 0-5 s, 16-29 s, 33-47,6 s ; extrait chanté 55,7-70,9 s) car des extraits musicaux non sous-titrés (5-16 s, 29-33 s, 47-55 s) font dériver l'aligneur sur la prise entière.",
+ "rush": "rush_9x16.mp4",
+ "genereLe": "2026-11-30T22:58:12",
+ "aligneur": "/Users/michaelphilibert/agent/outils/aligneur/aligner",
+ "phrases": [
+  {
+   "id": "P1",
+   "texte": "Je suis le genre de gars qui aspire à toujours plus de sérénité, et | s'il y a bien un projet qui m'accompagne en ce moment, c'est Far Away de Smils. C'est un petit EP 5 titres de 11 minutes qui s'écoute tout seul. Et moi je vais pas mentir, il me met bien. De toute façon c'est simple, en ce moment il tourne en boucle dans mon appart. C'est un petit EP parfait pour ce début d'hiver. Il y a un mood tout doux. Et ça du premier jusqu'au dernier son, et comme il le dit lui-même. Et pour le coup c'est vraiment réussi, que ce soit la production, les thèmes abordés, ou encore son interprétation. Tout va dans ce sens. J'ai cherché un peu sur les réseaux et j'ai vu personne en parler, pourtant c'est un projet qui mérite d'être écouté, je pense que vous allez me dire merci les frères. Je vous laisse un petit extrait en espérant vous avoir donné envie, let's go. Je suis pas du genre collant, tu sais j'ai besoin d'mon air. Tu sais j'ai besoin d'mon oxygène. Tu sais j'ai besoin d'mon air. J'me prends plus la tête, j'ai arrêté les questions.",
+   "morceaux": [
+    "c00"
+   ],
+   "parMorceau": [
+    {
+     "morceau": "c00",
+     "start": 0.0,
+     "end": 71.8,
+     "fenetreS": [
+      0.0,
+      72.15
+     ],
+     "statut": "ok",
+     "mots": [
+      {
+       "mot": "Je",
+       "debutS": 0.0,
+       "finS": 0.16,
+       "whisperDebutS": 0.0,
+       "whisperFinS": 0.16
+      },
+      {
+       "mot": "suis",
+       "debutS": 0.16,
+       "finS": 0.16,
+       "whisperDebutS": 0.16,
+       "whisperFinS": 0.16
+      },
+      {
+       "mot": "le",
+       "debutS": 0.16,
+       "finS": 0.32,
+       "whisperDebutS": 0.16,
+       "whisperFinS": 0.32
+      },
+      {
+       "mot": "genre",
+       "debutS": 0.32,
+       "finS": 0.32,
+       "whisperDebutS": 0.32,
+       "whisperFinS": 0.32
+      },
+      {
+       "mot": "de",
+       "debutS": 0.32,
+       "finS": 0.4,
+       "whisperDebutS": 0.32,
+       "whisperFinS": 0.4
+      },
+      {
+       "mot": "gars",
+       "debutS": 0.4,
+       "finS": 0.56,
+       "whisperDebutS": 0.4,
+       "whisperFinS": 0.56
+      },
+      {
+       "mot": "qui",
+       "debutS": 0.56,
+       "finS": 0.64,
+       "whisperDebutS": 0.56,
+       "whisperFinS": 0.64
+      },
+      {
+       "mot": "aspire",
+       "debutS": 0.64,
+       "finS": 0.88,
+       "whisperDebutS": 0.64,
+       "whisperFinS": 0.88
+      },
+      {
+       "mot": "à",
+       "debutS": 0.88,
+       "finS": 0.96,
+       "whisperDebutS": 0.88,
+       "whisperFinS": 0.96
+      },
+      {
+       "mot": "toujours",
+       "debutS": 0.96,
+       "finS": 1.28,
+       "whisperDebutS": 0.96,
+       "whisperFinS": 1.28
+      },
+      {
+       "mot": "plus",
+       "debutS": 1.28,
+       "finS": 1.44,
+       "whisperDebutS": 1.28,
+       "whisperFinS": 1.44
+      },
+      {
+       "mot": "de",
+       "debutS": 1.44,
+       "finS": 1.52,
+       "whisperDebutS": 1.44,
+       "whisperFinS": 1.52
+      },
+      {
+       "mot": "sérénité,",
+       "debutS": 1.52,
+       "finS": 2.08,
+       "whisperDebutS": 1.52,
+       "whisperFinS": 2.08
+      },
+      {
+       "mot": "et",
+       "debutS": 2.08,
+       "finS": 2.16,
+       "whisperDebutS": 2.08,
+       "whisperFinS": 2.16
+      },
+      {
+       "mot": "s'il",
+       "debutS": 2.16,
+       "finS": 2.32,
+       "whisperDebutS": 2.16,
+       "whisperFinS": 2.32
+      },
+      {
+       "mot": "y",
+       "debutS": 2.32,
+       "finS": 2.32,
+       "whisperDebutS": 2.32,
+       "whisperFinS": 2.32
+      },
+      {
+       "mot": "a",
+       "debutS": 2.32,
+       "finS": 2.4,
+       "whisperDebutS": 2.32,
+       "whisperFinS": 2.4
+      },
+      {
+       "mot": "bien",
+       "debutS": 2.4,
+       "finS": 2.64,
+       "whisperDebutS": 2.4,
+       "whisperFinS": 2.64
+      },
+      {
+       "mot": "un",
+       "debutS": 2.72,
+       "finS": 2.8,
+       "whisperDebutS": 2.72,
+       "whisperFinS": 2.8
+      },
+      {
+       "mot": "projet",
+       "debutS": 2.8,
+       "finS": 3.2,
+       "whisperDebutS": 2.8,
+       "whisperFinS": 3.2
+      },
+      {
+       "mot": "qui",
+       "debutS": 3.2,
+       "finS": 3.28,
+       "whisperDebutS": 3.2,
+       "whisperFinS": 3.28
+      },
+      {
+       "mot": "m'accompagne",
+       "debutS": 3.28,
+       "finS": 3.68,
+       "whisperDebutS": 3.28,
+       "whisperFinS": 3.68
+      },
+      {
+       "mot": "en",
+       "debutS": 3.68,
+       "finS": 3.68,
+       "whisperDebutS": 3.68,
+       "whisperFinS": 3.68
+      },
+      {
+       "mot": "ce",
+       "debutS": 3.68,
+       "finS": 3.84,
+       "whisperDebutS": 3.68,
+       "whisperFinS": 3.84
+      },
+      {
+       "mot": "moment,",
+       "debutS": 3.84,
+       "finS": 4.0,
+       "whisperDebutS": 3.84,
+       "whisperFinS": 4.0
+      },
+      {
+       "mot": "c'est",
+       "debutS": 4.0,
+       "finS": 4.16,
+       "whisperDebutS": 4.0,
+       "whisperFinS": 4.16
+      },
+      {
+       "mot": "Far",
+       "debutS": 4.16,
+       "finS": 4.4,
+       "whisperDebutS": 4.16,
+       "whisperFinS": 4.4
+      },
+      {
+       "mot": "Away",
+       "debutS": 4.4,
+       "finS": 4.64,
+       "whisperDebutS": 4.4,
+       "whisperFinS": 4.64
+      },
+      {
+       "mot": "de",
+       "debutS": 4.64,
+       "finS": 4.8,
+       "whisperDebutS": 4.64,
+       "whisperFinS": 4.8
+      },
+      {
+       "mot": "Smils.",
+       "debutS": 4.8,
+       "finS": 5.32,
+       "whisperDebutS": 4.8,
+       "whisperFinS": 5.32
+      },
+      {
+       "mot": "C'est",
+       "debutS": 16.26,
+       "finS": 16.54,
+       "whisperDebutS": 16.26,
+       "whisperFinS": 16.54
+      },
+      {
+       "mot": "un",
+       "debutS": 16.54,
+       "finS": 16.7,
+       "whisperDebutS": 16.54,
+       "whisperFinS": 16.7
+      },
+      {
+       "mot": "petit",
+       "debutS": 16.7,
+       "finS": 16.86,
+       "whisperDebutS": 16.7,
+       "whisperFinS": 16.86
+      },
+      {
+       "mot": "EP",
+       "debutS": 16.86,
+       "finS": 17.1,
+       "whisperDebutS": 16.86,
+       "whisperFinS": 17.1
+      },
+      {
+       "mot": "5",
+       "debutS": 17.1,
+       "finS": 17.34,
+       "whisperDebutS": 17.1,
+       "whisperFinS": 17.34
+      },
+      {
+       "mot": "titres",
+       "debutS": 17.34,
+       "finS": 17.58,
+       "whisperDebutS": 17.34,
+       "whisperFinS": 17.58
+      },
+      {
+       "mot": "de",
+       "debutS": 17.58,
+       "finS": 17.66,
+       "whisperDebutS": 17.58,
+       "whisperFinS": 17.66
+      },
+      {
+       "mot": "11",
+       "debutS": 17.66,
+       "finS": 17.9,
+       "whisperDebutS": 17.66,
+       "whisperFinS": 17.9
+      },
+      {
+       "mot": "minutes",
+       "debutS": 17.9,
+       "finS": 18.22,
+       "whisperDebutS": 17.9,
+       "whisperFinS": 18.22
+      },
+      {
+       "mot": "qui",
+       "debutS": 18.22,
+       "finS": 18.3,
+       "whisperDebutS": 18.22,
+       "whisperFinS": 18.3
+      },
+      {
+       "mot": "s'écoute",
+       "debutS": 18.3,
+       "finS": 18.62,
+       "whisperDebutS": 18.3,
+       "whisperFinS": 18.62
+      },
+      {
+       "mot": "tout",
+       "debutS": 18.62,
+       "finS": 18.7,
+       "whisperDebutS": 18.62,
+       "whisperFinS": 18.7
+      },
+      {
+       "mot": "seul.",
+       "debutS": 18.7,
+       "finS": 19.1,
+       "whisperDebutS": 18.7,
+       "whisperFinS": 19.1
+      },
+      {
+       "mot": "Et",
+       "debutS": 19.1,
+       "finS": 19.1,
+       "whisperDebutS": 19.1,
+       "whisperFinS": 19.1
+      },
+      {
+       "mot": "moi",
+       "debutS": 19.1,
+       "finS": 19.26,
+       "whisperDebutS": 19.1,
+       "whisperFinS": 19.26
+      },
+      {
+       "mot": "je",
+       "debutS": 19.26,
+       "finS": 19.34,
+       "whisperDebutS": 19.26,
+       "whisperFinS": 19.34
+      },
+      {
+       "mot": "vais",
+       "debutS": 19.34,
+       "finS": 19.42,
+       "whisperDebutS": 19.34,
+       "whisperFinS": 19.42
+      },
+      {
+       "mot": "pas",
+       "debutS": 19.42,
+       "finS": 19.5,
+       "whisperDebutS": 19.42,
+       "whisperFinS": 19.5
+      },
+      {
+       "mot": "mentir,",
+       "debutS": 19.5,
+       "finS": 19.9,
+       "whisperDebutS": 19.5,
+       "whisperFinS": 19.9
+      },
+      {
+       "mot": "il",
+       "debutS": 19.98,
+       "finS": 20.14,
+       "whisperDebutS": 19.98,
+       "whisperFinS": 20.14
+      },
+      {
+       "mot": "me",
+       "debutS": 20.14,
+       "finS": 20.3,
+       "whisperDebutS": 20.14,
+       "whisperFinS": 20.3
+      },
+      {
+       "mot": "met",
+       "debutS": 20.3,
+       "finS": 20.46,
+       "whisperDebutS": 20.3,
+       "whisperFinS": 20.46
+      },
+      {
+       "mot": "bien.",
+       "debutS": 20.46,
+       "finS": 20.62,
+       "whisperDebutS": 20.46,
+       "whisperFinS": 20.62
+      },
+      {
+       "mot": "De",
+       "debutS": 20.94,
+       "finS": 20.94,
+       "whisperDebutS": 20.94,
+       "whisperFinS": 20.94
+      },
+      {
+       "mot": "toute",
+       "debutS": 20.94,
+       "finS": 20.94,
+       "whisperDebutS": 20.94,
+       "whisperFinS": 20.94
+      },
+      {
+       "mot": "façon",
+       "debutS": 20.94,
+       "finS": 21.18,
+       "whisperDebutS": 20.94,
+       "whisperFinS": 21.18
+      },
+      {
+       "mot": "c'est",
+       "debutS": 21.18,
+       "finS": 21.34,
+       "whisperDebutS": 21.18,
+       "whisperFinS": 21.34
+      },
+      {
+       "mot": "simple,",
+       "debutS": 21.34,
+       "finS": 21.58,
+       "whisperDebutS": 21.34,
+       "whisperFinS": 21.58
+      },
+      {
+       "mot": "en",
+       "debutS": 21.58,
+       "finS": 21.66,
+       "whisperDebutS": 21.58,
+       "whisperFinS": 21.66
+      },
+      {
+       "mot": "ce",
+       "debutS": 21.66,
+       "finS": 21.66,
+       "whisperDebutS": 21.66,
+       "whisperFinS": 21.66
+      },
+      {
+       "mot": "moment",
+       "debutS": 21.66,
+       "finS": 21.82,
+       "whisperDebutS": 21.66,
+       "whisperFinS": 21.82
+      },
+      {
+       "mot": "il",
+       "debutS": 21.82,
+       "finS": 21.82,
+       "whisperDebutS": 21.82,
+       "whisperFinS": 21.82
+      },
+      {
+       "mot": "tourne",
+       "debutS": 21.82,
+       "finS": 21.98,
+       "whisperDebutS": 21.82,
+       "whisperFinS": 21.98
+      },
+      {
+       "mot": "en",
+       "debutS": 21.98,
+       "finS": 22.06,
+       "whisperDebutS": 21.98,
+       "whisperFinS": 22.06
+      },
+      {
+       "mot": "boucle",
+       "debutS": 22.06,
+       "finS": 22.38,
+       "whisperDebutS": 22.06,
+       "whisperFinS": 22.38
+      },
+      {
+       "mot": "dans",
+       "debutS": 22.38,
+       "finS": 22.46,
+       "whisperDebutS": 22.38,
+       "whisperFinS": 22.46
+      },
+      {
+       "mot": "mon",
+       "debutS": 22.46,
+       "finS": 22.62,
+       "whisperDebutS": 22.46,
+       "whisperFinS": 22.62
+      },
+      {
+       "mot": "appart.",
+       "debutS": 22.62,
+       "finS": 22.86,
+       "whisperDebutS": 22.62,
+       "whisperFinS": 22.86
+      },
+      {
+       "mot": "C'est",
+       "debutS": 22.94,
+       "finS": 23.1,
+       "whisperDebutS": 22.94,
+       "whisperFinS": 23.1
+      },
+      {
+       "mot": "un",
+       "debutS": 23.1,
+       "finS": 23.18,
+       "whisperDebutS": 23.1,
+       "whisperFinS": 23.18
+      },
+      {
+       "mot": "petit",
+       "debutS": 23.18,
+       "finS": 23.34,
+       "whisperDebutS": 23.18,
+       "whisperFinS": 23.34
+      },
+      {
+       "mot": "EP",
+       "debutS": 23.34,
+       "finS": 23.58,
+       "whisperDebutS": 23.34,
+       "whisperFinS": 23.58
+      },
+      {
+       "mot": "parfait",
+       "debutS": 23.58,
+       "finS": 23.9,
+       "whisperDebutS": 23.58,
+       "whisperFinS": 23.9
+      },
+      {
+       "mot": "pour",
+       "debutS": 23.9,
+       "finS": 24.06,
+       "whisperDebutS": 23.9,
+       "whisperFinS": 24.06
+      },
+      {
+       "mot": "ce",
+       "debutS": 24.06,
+       "finS": 24.06,
+       "whisperDebutS": 24.06,
+       "whisperFinS": 24.06
+      },
+      {
+       "mot": "début",
+       "debutS": 24.06,
+       "finS": 24.3,
+       "whisperDebutS": 24.06,
+       "whisperFinS": 24.3
+      },
+      {
+       "mot": "d'hiver.",
+       "debutS": 24.3,
+       "finS": 24.62,
+       "whisperDebutS": 24.3,
+       "whisperFinS": 24.62
+      },
+      {
+       "mot": "Il",
+       "debutS": 24.7,
+       "finS": 24.78,
+       "whisperDebutS": 24.7,
+       "whisperFinS": 24.78
+      },
+      {
+       "mot": "y",
+       "debutS": 24.78,
+       "finS": 24.78,
+       "whisperDebutS": 24.78,
+       "whisperFinS": 24.78
+      },
+      {
+       "mot": "a",
+       "debutS": 24.78,
+       "finS": 24.78,
+       "whisperDebutS": 24.78,
+       "whisperFinS": 24.78
+      },
+      {
+       "mot": "un",
+       "debutS": 24.78,
+       "finS": 24.86,
+       "whisperDebutS": 24.78,
+       "whisperFinS": 24.86
+      },
+      {
+       "mot": "mood",
+       "debutS": 24.86,
+       "finS": 25.1,
+       "whisperDebutS": 24.86,
+       "whisperFinS": 25.1
+      },
+      {
+       "mot": "tout",
+       "debutS": 25.18,
+       "finS": 25.34,
+       "whisperDebutS": 25.18,
+       "whisperFinS": 25.34
+      },
+      {
+       "mot": "doux.",
+       "debutS": 25.34,
+       "finS": 25.58,
+       "whisperDebutS": 25.34,
+       "whisperFinS": 25.58
+      },
+      {
+       "mot": "Et",
+       "debutS": 25.66,
+       "finS": 25.82,
+       "whisperDebutS": 25.66,
+       "whisperFinS": 25.82
+      },
+      {
+       "mot": "ça",
+       "debutS": 25.82,
+       "finS": 25.98,
+       "whisperDebutS": 25.82,
+       "whisperFinS": 25.98
+      },
+      {
+       "mot": "du",
+       "debutS": 25.98,
+       "finS": 26.06,
+       "whisperDebutS": 25.98,
+       "whisperFinS": 26.06
+      },
+      {
+       "mot": "premier",
+       "debutS": 26.06,
+       "finS": 26.46,
+       "whisperDebutS": 26.06,
+       "whisperFinS": 26.46
+      },
+      {
+       "mot": "jusqu'au",
+       "debutS": 26.46,
+       "finS": 26.78,
+       "whisperDebutS": 26.46,
+       "whisperFinS": 26.78
+      },
+      {
+       "mot": "dernier",
+       "debutS": 26.78,
+       "finS": 27.1,
+       "whisperDebutS": 26.78,
+       "whisperFinS": 27.1
+      },
+      {
+       "mot": "son,",
+       "debutS": 27.1,
+       "finS": 27.42,
+       "whisperDebutS": 27.1,
+       "whisperFinS": 27.42
+      },
+      {
+       "mot": "et",
+       "debutS": 27.58,
+       "finS": 27.66,
+       "whisperDebutS": 27.58,
+       "whisperFinS": 27.66
+      },
+      {
+       "mot": "comme",
+       "debutS": 27.66,
+       "finS": 27.82,
+       "whisperDebutS": 27.66,
+       "whisperFinS": 27.82
+      },
+      {
+       "mot": "il",
+       "debutS": 27.82,
+       "finS": 27.9,
+       "whisperDebutS": 27.82,
+       "whisperFinS": 27.9
+      },
+      {
+       "mot": "le",
+       "debutS": 27.9,
+       "finS": 27.98,
+       "whisperDebutS": 27.9,
+       "whisperFinS": 27.98
+      },
+      {
+       "mot": "dit",
+       "debutS": 27.98,
+       "finS": 28.06,
+       "whisperDebutS": 27.98,
+       "whisperFinS": 28.06
+      },
+      {
+       "mot": "lui-même.",
+       "debutS": 28.14,
+       "finS": 28.61,
+       "whisperDebutS": 28.14,
+       "whisperFinS": 28.61
+      },
+      {
+       "mot": "Et",
+       "debutS": 33.0,
+       "finS": 33.08,
+       "whisperDebutS": 33.0,
+       "whisperFinS": 33.08
+      },
+      {
+       "mot": "pour",
+       "debutS": 33.08,
+       "finS": 33.24,
+       "whisperDebutS": 33.08,
+       "whisperFinS": 33.24
+      },
+      {
+       "mot": "le",
+       "debutS": 33.24,
+       "finS": 33.32,
+       "whisperDebutS": 33.24,
+       "whisperFinS": 33.32
+      },
+      {
+       "mot": "coup",
+       "debutS": 33.32,
+       "finS": 33.48,
+       "whisperDebutS": 33.32,
+       "whisperFinS": 33.48
+      },
+      {
+       "mot": "c'est",
+       "debutS": 33.48,
+       "finS": 33.56,
+       "whisperDebutS": 33.48,
+       "whisperFinS": 33.56
+      },
+      {
+       "mot": "vraiment",
+       "debutS": 33.56,
+       "finS": 33.88,
+       "whisperDebutS": 33.56,
+       "whisperFinS": 33.88
+      },
+      {
+       "mot": "réussi,",
+       "debutS": 33.88,
+       "finS": 34.28,
+       "whisperDebutS": 33.88,
+       "whisperFinS": 34.28
+      },
+      {
+       "mot": "que",
+       "debutS": 34.28,
+       "finS": 34.36,
+       "whisperDebutS": 34.28,
+       "whisperFinS": 34.36
+      },
+      {
+       "mot": "ce",
+       "debutS": 34.36,
+       "finS": 34.44,
+       "whisperDebutS": 34.36,
+       "whisperFinS": 34.44
+      },
+      {
+       "mot": "soit",
+       "debutS": 34.44,
+       "finS": 34.68,
+       "whisperDebutS": 34.44,
+       "whisperFinS": 34.68
+      },
+      {
+       "mot": "la",
+       "debutS": 34.68,
+       "finS": 34.76,
+       "whisperDebutS": 34.68,
+       "whisperFinS": 34.76
+      },
+      {
+       "mot": "production,",
+       "debutS": 34.76,
+       "finS": 35.32,
+       "whisperDebutS": 34.76,
+       "whisperFinS": 35.32
+      },
+      {
+       "mot": "les",
+       "debutS": 35.56,
+       "finS": 35.72,
+       "whisperDebutS": 35.56,
+       "whisperFinS": 35.72
+      },
+      {
+       "mot": "thèmes",
+       "debutS": 35.72,
+       "finS": 35.88,
+       "whisperDebutS": 35.72,
+       "whisperFinS": 35.88
+      },
+      {
+       "mot": "abordés,",
+       "debutS": 35.88,
+       "finS": 36.36,
+       "whisperDebutS": 35.88,
+       "whisperFinS": 36.36
+      },
+      {
+       "mot": "ou",
+       "debutS": 36.36,
+       "finS": 36.6,
+       "whisperDebutS": 36.36,
+       "whisperFinS": 36.6
+      },
+      {
+       "mot": "encore",
+       "debutS": 36.6,
+       "finS": 36.76,
+       "whisperDebutS": 36.6,
+       "whisperFinS": 36.76
+      },
+      {
+       "mot": "son",
+       "debutS": 36.76,
+       "finS": 36.92,
+       "whisperDebutS": 36.76,
+       "whisperFinS": 36.92
+      },
+      {
+       "mot": "interprétation.",
+       "debutS": 36.92,
+       "finS": 37.72,
+       "whisperDebutS": 36.92,
+       "whisperFinS": 37.72
+      },
+      {
+       "mot": "Tout",
+       "debutS": 37.96,
+       "finS": 38.12,
+       "whisperDebutS": 37.96,
+       "whisperFinS": 38.12
+      },
+      {
+       "mot": "va",
+       "debutS": 38.12,
+       "finS": 38.36,
+       "whisperDebutS": 38.12,
+       "whisperFinS": 38.36
+      },
+      {
+       "mot": "dans",
+       "debutS": 38.36,
+       "finS": 38.44,
+       "whisperDebutS": 38.36,
+       "whisperFinS": 38.44
+      },
+      {
+       "mot": "ce",
+       "debutS": 38.44,
+       "finS": 38.6,
+       "whisperDebutS": 38.44,
+       "whisperFinS": 38.6
+      },
+      {
+       "mot": "sens.",
+       "debutS": 38.6,
+       "finS": 38.92,
+       "whisperDebutS": 38.6,
+       "whisperFinS": 38.92
+      },
+      {
+       "mot": "J'ai",
+       "debutS": 39.24,
+       "finS": 39.4,
+       "whisperDebutS": 39.24,
+       "whisperFinS": 39.4
+      },
+      {
+       "mot": "cherché",
+       "debutS": 39.4,
+       "finS": 39.56,
+       "whisperDebutS": 39.4,
+       "whisperFinS": 39.56
+      },
+      {
+       "mot": "un",
+       "debutS": 39.56,
+       "finS": 39.72,
+       "whisperDebutS": 39.56,
+       "whisperFinS": 39.72
+      },
+      {
+       "mot": "peu",
+       "debutS": 39.72,
+       "finS": 39.8,
+       "whisperDebutS": 39.72,
+       "whisperFinS": 39.8
+      },
+      {
+       "mot": "sur",
+       "debutS": 39.8,
+       "finS": 39.96,
+       "whisperDebutS": 39.8,
+       "whisperFinS": 39.96
+      },
+      {
+       "mot": "les",
+       "debutS": 39.96,
+       "finS": 40.04,
+       "whisperDebutS": 39.96,
+       "whisperFinS": 40.04
+      },
+      {
+       "mot": "réseaux",
+       "debutS": 40.04,
+       "finS": 40.28,
+       "whisperDebutS": 40.04,
+       "whisperFinS": 40.28
+      },
+      {
+       "mot": "et",
+       "debutS": 40.28,
+       "finS": 40.36,
+       "whisperDebutS": 40.28,
+       "whisperFinS": 40.36
+      },
+      {
+       "mot": "j'ai",
+       "debutS": 40.36,
+       "finS": 40.44,
+       "whisperDebutS": 40.36,
+       "whisperFinS": 40.44
+      },
+      {
+       "mot": "vu",
+       "debutS": 40.44,
+       "finS": 40.52,
+       "whisperDebutS": 40.44,
+       "whisperFinS": 40.52
+      },
+      {
+       "mot": "personne",
+       "debutS": 40.52,
+       "finS": 40.92,
+       "whisperDebutS": 40.52,
+       "whisperFinS": 40.92
+      },
+      {
+       "mot": "en",
+       "debutS": 40.92,
+       "finS": 41.0,
+       "whisperDebutS": 40.92,
+       "whisperFinS": 41.0
+      },
+      {
+       "mot": "parler,",
+       "debutS": 41.0,
+       "finS": 41.32,
+       "whisperDebutS": 41.0,
+       "whisperFinS": 41.32
+      },
+      {
+       "mot": "pourtant",
+       "debutS": 41.32,
+       "finS": 41.56,
+       "whisperDebutS": 41.32,
+       "whisperFinS": 41.56
+      },
+      {
+       "mot": "c'est",
+       "debutS": 41.56,
+       "finS": 41.64,
+       "whisperDebutS": 41.56,
+       "whisperFinS": 41.64
+      },
+      {
+       "mot": "un",
+       "debutS": 41.64,
+       "finS": 41.8,
+       "whisperDebutS": 41.64,
+       "whisperFinS": 41.8
+      },
+      {
+       "mot": "projet",
+       "debutS": 41.8,
+       "finS": 42.04,
+       "whisperDebutS": 41.8,
+       "whisperFinS": 42.04
+      },
+      {
+       "mot": "qui",
+       "debutS": 42.04,
+       "finS": 42.2,
+       "whisperDebutS": 42.04,
+       "whisperFinS": 42.2
+      },
+      {
+       "mot": "mérite",
+       "debutS": 42.2,
+       "finS": 42.52,
+       "whisperDebutS": 42.2,
+       "whisperFinS": 42.52
+      },
+      {
+       "mot": "d'être",
+       "debutS": 42.52,
+       "finS": 42.68,
+       "whisperDebutS": 42.52,
+       "whisperFinS": 42.68
+      },
+      {
+       "mot": "écouté,",
+       "debutS": 42.68,
+       "finS": 43.08,
+       "whisperDebutS": 42.68,
+       "whisperFinS": 43.08
+      },
+      {
+       "mot": "je",
+       "debutS": 43.24,
+       "finS": 43.24,
+       "whisperDebutS": 43.24,
+       "whisperFinS": 43.24
+      },
+      {
+       "mot": "pense",
+       "debutS": 43.32,
+       "finS": 43.48,
+       "whisperDebutS": 43.32,
+       "whisperFinS": 43.48
+      },
+      {
+       "mot": "que",
+       "debutS": 43.48,
+       "finS": 43.56,
+       "whisperDebutS": 43.48,
+       "whisperFinS": 43.56
+      },
+      {
+       "mot": "vous",
+       "debutS": 43.56,
+       "finS": 43.64,
+       "whisperDebutS": 43.56,
+       "whisperFinS": 43.64
+      },
+      {
+       "mot": "allez",
+       "debutS": 43.64,
+       "finS": 43.72,
+       "whisperDebutS": 43.64,
+       "whisperFinS": 43.72
+      },
+      {
+       "mot": "me",
+       "debutS": 43.72,
+       "finS": 43.8,
+       "whisperDebutS": 43.72,
+       "whisperFinS": 43.8
+      },
+      {
+       "mot": "dire",
+       "debutS": 43.8,
+       "finS": 43.88,
+       "whisperDebutS": 43.8,
+       "whisperFinS": 43.88
+      },
+      {
+       "mot": "merci",
+       "debutS": 43.88,
+       "finS": 44.12,
+       "whisperDebutS": 43.88,
+       "whisperFinS": 44.12
+      },
+      {
+       "mot": "les",
+       "debutS": 44.12,
+       "finS": 44.2,
+       "whisperDebutS": 44.12,
+       "whisperFinS": 44.2
+      },
+      {
+       "mot": "frères.",
+       "debutS": 44.2,
+       "finS": 44.44,
+       "whisperDebutS": 44.2,
+       "whisperFinS": 44.44
+      },
+      {
+       "mot": "Je",
+       "debutS": 44.68,
+       "finS": 44.68,
+       "whisperDebutS": 44.68,
+       "whisperFinS": 44.68
+      },
+      {
+       "mot": "vous",
+       "debutS": 44.76,
+       "finS": 44.84,
+       "whisperDebutS": 44.76,
+       "whisperFinS": 44.84
+      },
+      {
+       "mot": "laisse",
+       "debutS": 44.84,
+       "finS": 44.92,
+       "whisperDebutS": 44.84,
+       "whisperFinS": 44.92
+      },
+      {
+       "mot": "un",
+       "debutS": 44.92,
+       "finS": 45.0,
+       "whisperDebutS": 44.92,
+       "whisperFinS": 45.0
+      },
+      {
+       "mot": "petit",
+       "debutS": 45.0,
+       "finS": 45.16,
+       "whisperDebutS": 45.0,
+       "whisperFinS": 45.16
+      },
+      {
+       "mot": "extrait",
+       "debutS": 45.16,
+       "finS": 45.4,
+       "whisperDebutS": 45.16,
+       "whisperFinS": 45.4
+      },
+      {
+       "mot": "en",
+       "debutS": 45.4,
+       "finS": 45.48,
+       "whisperDebutS": 45.4,
+       "whisperFinS": 45.48
+      },
+      {
+       "mot": "espérant",
+       "debutS": 45.48,
+       "finS": 45.8,
+       "whisperDebutS": 45.48,
+       "whisperFinS": 45.8
+      },
+      {
+       "mot": "vous",
+       "debutS": 45.8,
+       "finS": 45.96,
+       "whisperDebutS": 45.8,
+       "whisperFinS": 45.96
+      },
+      {
+       "mot": "avoir",
+       "debutS": 45.96,
+       "finS": 46.2,
+       "whisperDebutS": 45.96,
+       "whisperFinS": 46.2
+      },
+      {
+       "mot": "donné",
+       "debutS": 46.2,
+       "finS": 46.44,
+       "whisperDebutS": 46.2,
+       "whisperFinS": 46.44
+      },
+      {
+       "mot": "envie,",
+       "debutS": 46.44,
+       "finS": 46.76,
+       "whisperDebutS": 46.44,
+       "whisperFinS": 46.76
+      },
+      {
+       "mot": "let's",
+       "debutS": 47.0,
+       "finS": 47.16,
+       "whisperDebutS": 47.0,
+       "whisperFinS": 47.16
+      },
+      {
+       "mot": "go.",
+       "debutS": 47.16,
+       "finS": 47.52,
+       "whisperDebutS": 47.16,
+       "whisperFinS": 47.52
+      },
+      {
+       "mot": "Je",
+       "debutS": 56.7,
+       "finS": 57.7,
+       "whisperDebutS": 56.5,
+       "whisperFinS": 56.66
+      },
+      {
+       "mot": "suis",
+       "debutS": 57.78,
+       "finS": 57.78,
+       "whisperDebutS": 57.78,
+       "whisperFinS": 57.78
+      },
+      {
+       "mot": "pas",
+       "debutS": 58.02,
+       "finS": 58.18,
+       "whisperDebutS": 58.02,
+       "whisperFinS": 58.18
+      },
+      {
+       "mot": "du",
+       "debutS": 58.18,
+       "finS": 58.26,
+       "whisperDebutS": 58.18,
+       "whisperFinS": 58.26
+      },
+      {
+       "mot": "genre",
+       "debutS": 58.34,
+       "finS": 58.66,
+       "whisperDebutS": 58.34,
+       "whisperFinS": 58.66
+      },
+      {
+       "mot": "collant,",
+       "debutS": 58.74,
+       "finS": 58.98,
+       "whisperDebutS": 58.74,
+       "whisperFinS": 58.98
+      },
+      {
+       "mot": "tu",
+       "debutS": 60.1,
+       "finS": 60.18,
+       "whisperDebutS": 60.1,
+       "whisperFinS": 60.18
+      },
+      {
+       "mot": "sais",
+       "debutS": 60.18,
+       "finS": 60.42,
+       "whisperDebutS": 60.18,
+       "whisperFinS": 60.42
+      },
+      {
+       "mot": "j'ai",
+       "debutS": 60.42,
+       "finS": 60.58,
+       "whisperDebutS": 60.42,
+       "whisperFinS": 60.58
+      },
+      {
+       "mot": "besoin",
+       "debutS": 60.58,
+       "finS": 60.98,
+       "whisperDebutS": 60.58,
+       "whisperFinS": 60.98
+      },
+      {
+       "mot": "d'mon",
+       "debutS": 60.98,
+       "finS": 61.06,
+       "whisperDebutS": 60.98,
+       "whisperFinS": 61.06
+      },
+      {
+       "mot": "air.",
+       "debutS": 61.06,
+       "finS": 61.3,
+       "whisperDebutS": 61.06,
+       "whisperFinS": 61.3
+      },
+      {
+       "mot": "Tu",
+       "debutS": 61.3,
+       "finS": 62.5,
+       "whisperDebutS": 61.3,
+       "whisperFinS": 62.5
+      },
+      {
+       "mot": "sais",
+       "debutS": 62.5,
+       "finS": 62.9,
+       "whisperDebutS": 62.5,
+       "whisperFinS": 62.9
+      },
+      {
+       "mot": "j'ai",
+       "debutS": 62.9,
+       "finS": 62.9,
+       "whisperDebutS": 62.9,
+       "whisperFinS": 62.9
+      },
+      {
+       "mot": "besoin",
+       "debutS": 62.9,
+       "finS": 63.22,
+       "whisperDebutS": 62.9,
+       "whisperFinS": 63.22
+      },
+      {
+       "mot": "d'mon",
+       "debutS": 63.22,
+       "finS": 63.54,
+       "whisperDebutS": 63.22,
+       "whisperFinS": 63.54
+      },
+      {
+       "mot": "oxygène.",
+       "debutS": 63.78,
+       "finS": 64.58,
+       "whisperDebutS": 63.78,
+       "whisperFinS": 64.58
+      },
+      {
+       "mot": "Tu",
+       "debutS": 64.66,
+       "finS": 64.82,
+       "whisperDebutS": 64.66,
+       "whisperFinS": 64.82
+      },
+      {
+       "mot": "sais",
+       "debutS": 64.82,
+       "finS": 64.98,
+       "whisperDebutS": 64.82,
+       "whisperFinS": 64.98
+      },
+      {
+       "mot": "j'ai",
+       "debutS": 64.98,
+       "finS": 65.14,
+       "whisperDebutS": 64.98,
+       "whisperFinS": 65.14
+      },
+      {
+       "mot": "besoin",
+       "debutS": 65.14,
+       "finS": 65.54,
+       "whisperDebutS": 65.14,
+       "whisperFinS": 65.54
+      },
+      {
+       "mot": "d'mon",
+       "debutS": 65.54,
+       "finS": 66.98,
+       "whisperDebutS": 65.54,
+       "whisperFinS": 66.98
+      },
+      {
+       "mot": "air.",
+       "debutS": 67.14,
+       "finS": 67.78,
+       "whisperDebutS": 67.14,
+       "whisperFinS": 67.78
+      },
+      {
+       "mot": "J'me",
+       "debutS": 67.86,
+       "finS": 67.86,
+       "whisperDebutS": 67.86,
+       "whisperFinS": 67.86
+      },
+      {
+       "mot": "prends",
+       "debutS": 68.18,
+       "finS": 68.34,
+       "whisperDebutS": 68.18,
+       "whisperFinS": 68.34
+      },
+      {
+       "mot": "plus",
+       "debutS": 68.34,
+       "finS": 68.5,
+       "whisperDebutS": 68.34,
+       "whisperFinS": 68.5
+      },
+      {
+       "mot": "la",
+       "debutS": 68.5,
+       "finS": 68.66,
+       "whisperDebutS": 68.5,
+       "whisperFinS": 68.66
+      },
+      {
+       "mot": "tête,",
+       "debutS": 68.66,
+       "finS": 68.9,
+       "whisperDebutS": 68.66,
+       "whisperFinS": 68.9
+      },
+      {
+       "mot": "j'ai",
+       "debutS": 68.9,
+       "finS": 69.06,
+       "whisperDebutS": 68.9,
+       "whisperFinS": 69.06
+      },
+      {
+       "mot": "arrêté",
+       "debutS": 69.06,
+       "finS": 69.62,
+       "whisperDebutS": 69.06,
+       "whisperFinS": 69.62
+      },
+      {
+       "mot": "les",
+       "debutS": 69.62,
+       "finS": 69.78,
+       "whisperDebutS": 69.62,
+       "whisperFinS": 69.78
+      },
+      {
+       "mot": "questions.",
+       "debutS": 69.86,
+       "finS": 70.54,
+       "whisperDebutS": 69.86,
+       "whisperFinS": 70.54
+      }
+     ],
+     "premierJeton": 0
+    }
+   ]
+  }
+ ]
+}

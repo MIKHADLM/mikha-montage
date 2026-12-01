@@ -1,0 +1,1597 @@
+{
+ "_comment": "Tous les mots reconnus dans le rush, en temps rush. 'garde' = présent dans le montage. Texte brut du modèle.",
+ "mots": [
+  {
+   "brut": "Je",
+   "debutS": 0.0,
+   "finS": 0.03,
+   "confiance": 0.92,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "suis",
+   "debutS": 0.1,
+   "finS": 0.22,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "le",
+   "debutS": 0.22,
+   "finS": 0.29,
+   "confiance": 0.96,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "genre",
+   "debutS": 0.29,
+   "finS": 0.48,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "de",
+   "debutS": 0.48,
+   "finS": 0.55,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "gars",
+   "debutS": 0.55,
+   "finS": 0.7,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "qui",
+   "debutS": 0.7,
+   "finS": 0.81,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "aspire",
+   "debutS": 0.81,
+   "finS": 1.03,
+   "confiance": 0.996,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "à",
+   "debutS": 1.03,
+   "finS": 1.06,
+   "confiance": 0.966,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "toujours",
+   "debutS": 1.06,
+   "finS": 1.36,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "plus",
+   "debutS": 1.36,
+   "finS": 1.51,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "de",
+   "debutS": 1.51,
+   "finS": 1.58,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "sérénité,",
+   "debutS": 1.58,
+   "finS": 2.03,
+   "confiance": 0.216,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "et",
+   "debutS": 2.03,
+   "finS": 2.12,
+   "confiance": 0.665,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "s'il",
+   "debutS": 2.12,
+   "finS": 2.28,
+   "confiance": 0.961,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "y",
+   "debutS": 2.29,
+   "finS": 2.33,
+   "confiance": 0.992,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "a",
+   "debutS": 2.33,
+   "finS": 2.37,
+   "confiance": 0.984,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "bien",
+   "debutS": 2.37,
+   "finS": 2.62,
+   "confiance": 0.992,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 2.62,
+   "finS": 2.86,
+   "confiance": 0.847,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "projet",
+   "debutS": 2.86,
+   "finS": 3.12,
+   "confiance": 0.965,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "qui",
+   "debutS": 3.12,
+   "finS": 3.21,
+   "confiance": 0.976,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "m'accompagne",
+   "debutS": 3.21,
+   "finS": 3.59,
+   "confiance": 0.986,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "en",
+   "debutS": 3.59,
+   "finS": 3.65,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ce",
+   "debutS": 3.65,
+   "finS": 3.71,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "moment,",
+   "debutS": 3.71,
+   "finS": 4.0,
+   "confiance": 0.951,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "c'est",
+   "debutS": 4.0,
+   "finS": 4.26,
+   "confiance": 0.984,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "Far",
+   "debutS": 4.26,
+   "finS": 4.42,
+   "confiance": 0.73,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "Away",
+   "debutS": 4.42,
+   "finS": 4.64,
+   "confiance": 0.988,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "de",
+   "debutS": 4.64,
+   "finS": 4.75,
+   "confiance": 0.955,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "Smils.",
+   "debutS": 4.75,
+   "finS": 5.21,
+   "confiance": 0.604,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "C'est",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "petit",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.996,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "EP",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.888,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "5",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.913,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "titres",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.813,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "de",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "11",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "minutes",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "qui",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.964,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "s'écoute",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.899,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tout",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "seul,",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.994,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "et",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "moi",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "je",
+   "debutS": 16.2,
+   "finS": 16.2,
+   "confiance": 0.957,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "vais",
+   "debutS": 16.3,
+   "finS": 16.48,
+   "confiance": 0.833,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "pas",
+   "debutS": 16.48,
+   "finS": 16.95,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "mentir,",
+   "debutS": 16.96,
+   "finS": 18.25,
+   "confiance": 0.987,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "il",
+   "debutS": 18.25,
+   "finS": 18.57,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "me",
+   "debutS": 18.57,
+   "finS": 18.88,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "met",
+   "debutS": 18.89,
+   "finS": 19.37,
+   "confiance": 0.996,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "bien.",
+   "debutS": 19.37,
+   "finS": 20.66,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "De",
+   "debutS": 20.92,
+   "finS": 20.92,
+   "confiance": 0.996,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "toute",
+   "debutS": 20.92,
+   "finS": 20.92,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "façon",
+   "debutS": 21.01,
+   "finS": 21.04,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "c'est",
+   "debutS": 21.04,
+   "finS": 21.19,
+   "confiance": 0.919,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "simple,",
+   "debutS": 21.19,
+   "finS": 21.44,
+   "confiance": 0.959,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "en",
+   "debutS": 21.44,
+   "finS": 21.49,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ce",
+   "debutS": 21.51,
+   "finS": 21.54,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "moment",
+   "debutS": 21.56,
+   "finS": 21.75,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "il",
+   "debutS": 21.75,
+   "finS": 21.81,
+   "confiance": 0.954,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tourne",
+   "debutS": 21.81,
+   "finS": 21.99,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "en",
+   "debutS": 21.99,
+   "finS": 22.06,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "boucle",
+   "debutS": 22.06,
+   "finS": 22.24,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "dans",
+   "debutS": 22.24,
+   "finS": 22.37,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "mon",
+   "debutS": 22.37,
+   "finS": 22.45,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "appart.",
+   "debutS": 22.46,
+   "finS": 22.86,
+   "confiance": 0.995,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "C'est",
+   "debutS": 22.86,
+   "finS": 23.08,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 23.08,
+   "finS": 23.17,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "petit",
+   "debutS": 23.17,
+   "finS": 23.4,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "EP",
+   "debutS": 23.4,
+   "finS": 23.48,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "parfait",
+   "debutS": 23.5,
+   "finS": 23.82,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "pour",
+   "debutS": 23.82,
+   "finS": 24.0,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ce",
+   "debutS": 24.0,
+   "finS": 24.08,
+   "confiance": 0.987,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "début",
+   "debutS": 24.09,
+   "finS": 24.32,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "d'hiver,",
+   "debutS": 24.32,
+   "finS": 24.71,
+   "confiance": 0.985,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "il",
+   "debutS": 24.71,
+   "finS": 24.8,
+   "confiance": 0.616,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "y",
+   "debutS": 24.8,
+   "finS": 24.84,
+   "confiance": 0.979,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "a",
+   "debutS": 24.84,
+   "finS": 24.88,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 24.88,
+   "finS": 24.97,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "mood",
+   "debutS": 24.97,
+   "finS": 25.15,
+   "confiance": 0.53,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tout",
+   "debutS": 25.15,
+   "finS": 25.33,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "doux,",
+   "debutS": 25.33,
+   "finS": 25.6,
+   "confiance": 0.992,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "et",
+   "debutS": 25.6,
+   "finS": 25.69,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ça",
+   "debutS": 25.69,
+   "finS": 25.78,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "du",
+   "debutS": 25.78,
+   "finS": 25.87,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "premier",
+   "debutS": 25.87,
+   "finS": 26.2,
+   "confiance": 0.981,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "jusqu'au",
+   "debutS": 26.2,
+   "finS": 26.56,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "dernier",
+   "debutS": 26.56,
+   "finS": 26.89,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "son,",
+   "debutS": 26.89,
+   "finS": 27.32,
+   "confiance": 0.679,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "et",
+   "debutS": 27.32,
+   "finS": 27.41,
+   "confiance": 0.985,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "comme",
+   "debutS": 27.41,
+   "finS": 27.63,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "il",
+   "debutS": 27.64,
+   "finS": 27.72,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "le",
+   "debutS": 27.74,
+   "finS": 27.82,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "dit",
+   "debutS": 27.82,
+   "finS": 27.96,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "lui-même.",
+   "debutS": 27.96,
+   "finS": 28.5,
+   "confiance": 0.265,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "Et",
+   "debutS": 30.09,
+   "finS": 30.14,
+   "confiance": 0.597,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "pour",
+   "debutS": 30.14,
+   "finS": 30.43,
+   "confiance": 0.978,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "le",
+   "debutS": 30.43,
+   "finS": 30.55,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "coup",
+   "debutS": 30.57,
+   "finS": 30.86,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "c'est",
+   "debutS": 30.86,
+   "finS": 31.22,
+   "confiance": 0.994,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "vraiment",
+   "debutS": 31.22,
+   "finS": 31.81,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "réussi,",
+   "debutS": 31.81,
+   "finS": 32.39,
+   "confiance": 0.949,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "que",
+   "debutS": 32.39,
+   "finS": 32.61,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ce",
+   "debutS": 32.61,
+   "finS": 32.75,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "soit",
+   "debutS": 32.75,
+   "finS": 33.04,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "la",
+   "debutS": 33.04,
+   "finS": 33.18,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "production,",
+   "debutS": 33.18,
+   "finS": 34.05,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "les",
+   "debutS": 34.05,
+   "finS": 34.27,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "thèmes",
+   "debutS": 34.27,
+   "finS": 34.7,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "abordés,",
+   "debutS": 34.7,
+   "finS": 35.34,
+   "confiance": 0.933,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ou",
+   "debutS": 35.34,
+   "finS": 35.48,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "encore",
+   "debutS": 35.48,
+   "finS": 35.92,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "son",
+   "debutS": 35.92,
+   "finS": 36.14,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "interprétation,",
+   "debutS": 36.14,
+   "finS": 37.28,
+   "confiance": 0.976,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tout",
+   "debutS": 37.28,
+   "finS": 37.57,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "va",
+   "debutS": 37.57,
+   "finS": 37.71,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "dans",
+   "debutS": 37.71,
+   "finS": 37.99,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "ce",
+   "debutS": 38.0,
+   "finS": 38.14,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "sens.",
+   "debutS": 38.14,
+   "finS": 38.86,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "J'ai",
+   "debutS": 39.26,
+   "finS": 39.26,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "cherché",
+   "debutS": 39.26,
+   "finS": 39.3,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 39.35,
+   "finS": 39.38,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "peu",
+   "debutS": 39.38,
+   "finS": 39.5,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "sur",
+   "debutS": 39.5,
+   "finS": 39.62,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "les",
+   "debutS": 39.62,
+   "finS": 39.74,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "réseaux",
+   "debutS": 39.74,
+   "finS": 40.01,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "et",
+   "debutS": 40.02,
+   "finS": 40.1,
+   "confiance": 0.551,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "j'ai",
+   "debutS": 40.1,
+   "finS": 40.25,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "vu",
+   "debutS": 40.26,
+   "finS": 40.33,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "personne",
+   "debutS": 40.33,
+   "finS": 40.67,
+   "confiance": 0.873,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "en",
+   "debutS": 40.67,
+   "finS": 40.75,
+   "confiance": 0.972,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "parler,",
+   "debutS": 40.75,
+   "finS": 41.08,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "pourtant",
+   "debutS": 41.08,
+   "finS": 41.41,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "c'est",
+   "debutS": 41.41,
+   "finS": 41.61,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 41.61,
+   "finS": 41.69,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "projet",
+   "debutS": 41.69,
+   "finS": 41.94,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "qui",
+   "debutS": 41.94,
+   "finS": 42.06,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "mérite",
+   "debutS": 42.06,
+   "finS": 42.3,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "d'être",
+   "debutS": 42.3,
+   "finS": 42.54,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "écouté,",
+   "debutS": 42.54,
+   "finS": 43.0,
+   "confiance": 0.756,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "je",
+   "debutS": 43.0,
+   "finS": 43.05,
+   "confiance": 0.976,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "pense",
+   "debutS": 43.06,
+   "finS": 43.22,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "que",
+   "debutS": 43.22,
+   "finS": 43.32,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "vous",
+   "debutS": 43.32,
+   "finS": 43.45,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "allez",
+   "debutS": 43.45,
+   "finS": 43.61,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "me",
+   "debutS": 43.61,
+   "finS": 43.67,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "dire",
+   "debutS": 43.67,
+   "finS": 43.8,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "merci",
+   "debutS": 43.8,
+   "finS": 43.96,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "les",
+   "debutS": 43.96,
+   "finS": 44.05,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "frères.",
+   "debutS": 44.06,
+   "finS": 44.41,
+   "confiance": 0.985,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "Je",
+   "debutS": 44.66,
+   "finS": 44.66,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "vous",
+   "debutS": 44.66,
+   "finS": 44.67,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "laisse",
+   "debutS": 44.76,
+   "finS": 44.93,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "un",
+   "debutS": 44.93,
+   "finS": 45.01,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "petit",
+   "debutS": 45.01,
+   "finS": 45.21,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "extrait",
+   "debutS": 45.21,
+   "finS": 45.51,
+   "confiance": 0.996,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "en",
+   "debutS": 45.51,
+   "finS": 45.59,
+   "confiance": 0.998,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "espérant",
+   "debutS": 45.59,
+   "finS": 45.93,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "vous",
+   "debutS": 45.93,
+   "finS": 46.1,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "avoir",
+   "debutS": 46.1,
+   "finS": 46.31,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "donné",
+   "debutS": 46.31,
+   "finS": 46.51,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "envie,",
+   "debutS": 46.52,
+   "finS": 46.81,
+   "confiance": 0.473,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "let's",
+   "debutS": 46.81,
+   "finS": 47.02,
+   "confiance": 0.991,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "go.",
+   "debutS": 47.02,
+   "finS": 47.34,
+   "confiance": 0.632,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "Je",
+   "debutS": 55.96,
+   "finS": 56.15,
+   "confiance": 0.067,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "suis",
+   "debutS": 56.15,
+   "finS": 56.73,
+   "confiance": 0.225,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "pas",
+   "debutS": 56.73,
+   "finS": 57.14,
+   "confiance": 0.955,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "du",
+   "debutS": 57.16,
+   "finS": 57.45,
+   "confiance": 0.995,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "genre",
+   "debutS": 57.45,
+   "finS": 58.17,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "collant,",
+   "debutS": 58.17,
+   "finS": 59.36,
+   "confiance": 0.779,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tu",
+   "debutS": 59.36,
+   "finS": 59.52,
+   "confiance": 0.99,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "sais",
+   "debutS": 59.52,
+   "finS": 59.84,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "j'ai",
+   "debutS": 59.84,
+   "finS": 60.15,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "besoin",
+   "debutS": 60.16,
+   "finS": 60.64,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "d'mon",
+   "debutS": 60.64,
+   "finS": 61.05,
+   "confiance": 0.337,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "air,",
+   "debutS": 61.05,
+   "finS": 61.45,
+   "confiance": 0.945,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tu",
+   "debutS": 61.45,
+   "finS": 61.61,
+   "confiance": 0.995,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "sais",
+   "debutS": 61.61,
+   "finS": 61.93,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "j'ai",
+   "debutS": 61.93,
+   "finS": 62.24,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "besoin",
+   "debutS": 62.25,
+   "finS": 62.73,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "d'mon",
+   "debutS": 62.74,
+   "finS": 63.14,
+   "confiance": 0.984,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "oxygène,",
+   "debutS": 63.14,
+   "finS": 63.85,
+   "confiance": 0.955,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tu",
+   "debutS": 63.86,
+   "finS": 64.02,
+   "confiance": 0.992,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "sais",
+   "debutS": 64.02,
+   "finS": 64.34,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "j'ai",
+   "debutS": 64.34,
+   "finS": 64.66,
+   "confiance": 1.0,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "besoin",
+   "debutS": 64.66,
+   "finS": 65.15,
+   "confiance": 0.999,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "d'mon",
+   "debutS": 65.15,
+   "finS": 65.55,
+   "confiance": 0.987,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "air.",
+   "debutS": 65.55,
+   "finS": 66.2,
+   "confiance": 0.838,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "J'me",
+   "debutS": 67.82,
+   "finS": 67.82,
+   "confiance": 0.905,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "prends",
+   "debutS": 67.82,
+   "finS": 67.82,
+   "confiance": 0.982,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "plus",
+   "debutS": 67.82,
+   "finS": 67.82,
+   "confiance": 0.978,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "la",
+   "debutS": 67.82,
+   "finS": 67.82,
+   "confiance": 0.997,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "tête,",
+   "debutS": 67.92,
+   "finS": 68.22,
+   "confiance": 0.53,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "j'ai",
+   "debutS": 68.22,
+   "finS": 68.57,
+   "confiance": 0.984,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "arrêté",
+   "debutS": 68.58,
+   "finS": 69.12,
+   "confiance": 0.995,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "les",
+   "debutS": 69.13,
+   "finS": 69.41,
+   "confiance": 0.984,
+   "morceau": "c00",
+   "garde": true
+  },
+  {
+   "brut": "questions.",
+   "debutS": 69.41,
+   "finS": 70.36,
+   "confiance": 0.939,
+   "morceau": "c00",
+   "garde": true
+  }
+ ]
+}

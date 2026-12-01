@@ -1,0 +1,38 @@
+{
+ "_comment": "Découpage du rush : segments gardés, dans l'ordre du montage. Généré par remotion/scripts/decouper_transcription.py depuis choix.json. Temps en secondes et en images.",
+ "source": "a_monter/7/rush_9x16.mp4",
+ "fps": 30,
+ "margeS": 0.08,
+ "silence": {
+  "seuilDb": -40,
+  "dureeMinS": 0.3
+ },
+ "dureeMontageS": 71.867,
+ "dureeMontageFrames": 2156,
+ "phrases": [
+  {
+   "id": "P1",
+   "montageDebutS": 0.0,
+   "montageFinS": 71.867,
+   "texte": "Je suis le genre de gars qui aspire à toujours plus de sérénité, et s'il y a bien un projet qui m'accompagne en ce moment, c'est Far Away de Smils. C'est un petit EP 5 titres de 11 minutes qui s'écoute tout seul. Et moi je vais pas mentir, il me met bien. De toute façon c'est simple, en ce moment il tourne en boucle dans mon appart. C'est un petit EP parfait pour ce début d'hiver. Il y a un mood tout doux. Et ça du premier jusqu'au dernier son, et comme il le dit lui-même. Et pour le coup c'est vraiment réussi, que ce soit la production, les thèmes abordés, ou encore son interprétation. Tout va dans ce sens. J'ai cherché un peu sur les réseaux et j'ai vu personne en parler, pourtant c'est un projet qui mérite d'être écouté, je pense que vous allez me dire merci les frères. Je vous laisse un petit extrait en espérant vous avoir donné envie, let's go. Je suis pas du genre collant, tu sais j'ai besoin d'mon air. Tu sais j'ai besoin d'mon oxygène. Tu sais j'ai besoin d'mon air. J'me prends plus la tête, j'ai arrêté les questions."
+  }
+ ],
+ "segments": [
+  {
+   "id": 1,
+   "phrase": "P1",
+   "morceau": "c00",
+   "paroleDebutS": 0.0,
+   "paroleFinS": 71.8,
+   "sourceDebutFrame": 0,
+   "sourceFinFrame": 2156,
+   "dureeFrames": 2156,
+   "montageDebutFrame": 0,
+   "sourceDebutS": 0.0,
+   "sourceFinS": 71.867,
+   "montageDebutS": 0.0,
+   "montageFinS": 71.867
+  }
+ ],
+ "coupes": []
+}

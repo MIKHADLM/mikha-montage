@@ -178,7 +178,7 @@ for ph in choix["phrases"]:
         fin_parole = c["end"]
         if a_m:
             fin_parole = bord(a_m["mots"][-1]["finS"], c["end"], ph, f"fin de {morceau}")
-        src_debut_f = round((debut_parole - MARGE) * FPS)
+        src_debut_f = max(0, round((debut_parole - MARGE) * FPS))  # jamais avant la 1re image du rush (prise qui commence à 0 s)
         src_fin_f = round((fin_parole + MARGE) * FPS)
         seg = {
             "id": len(segments) + len(segs_ph) + 1, "phrase": ph["id"], "morceau": morceau,
@@ -224,10 +224,16 @@ for ph in choix["phrases"]:
     for g_i, g in enumerate(grouper(mots_ph, coupes_forcees)):
         for k in g:
             mots_ph[k]["groupe"] = g_i
+    # "blocsParPhrase": true (style 2) : un bloc de sous-titres par phrase de ponctuation (. ! ? …) à
+    # l'intérieur d'une phrase du choix, pour garder une prise entière sans la couper
+    bloc_n = 0
     for i, m in enumerate(mots_ph):
+        bloc_id = f"{ph['id']}s{bloc_n + 1}" if choix.get("blocsParPhrase") else ph["id"]
+        if choix.get("blocsParPhrase") and re.search(r"[.!?…]$", m["jeton"]):
+            bloc_n += 1
         mots_gardes.append({
             "id": f"{ph['id']}-{i + 1}", "texte": affichage(m["jeton"]), "brut": m["brut"],
-            "debutS": m["debutS"], "finS": m["finS"], "phrase": ph["id"], "debutPhrase": i == 0,
+            "debutS": m["debutS"], "finS": m["finS"], "phrase": bloc_id, "debutPhrase": i == 0,
             "groupe": f"{ph['id']}-g{m['groupe'] + 1}", "segment": m["segment"], "confiance": m["confiance"],
         })
         if "temps" in m:
