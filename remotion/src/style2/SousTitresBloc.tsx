@@ -9,7 +9,7 @@ import { loadFont } from "@remotion/fonts";
 import { useEffect, useMemo, useState } from "react";
 import { staticFile, useCurrentFrame, useDelayRender } from "remotion";
 import { CANEVAS } from "../charte/tokens";
-import { BLOC, ENCRE, IMAGE, POLICE_STYLE2 } from "./tokens";
+import { BLOC, ENCRE, IMAGE, POLICE_STYLE2, ZIGZAG } from "./tokens";
 
 let chargement: Promise<unknown> | null = null;
 const charger = () =>
@@ -38,7 +38,13 @@ export const PolicesStyle2: React.FC<{ children: React.ReactNode }> = ({
   return pret ? <>{children}</> : null;
 };
 
-type MotSource = { texte: string; phrase: string; debut: number; fin: number };
+type MotSource = {
+  texte: string;
+  phrase: string;
+  debut: number;
+  fin: number;
+  groupe?: string;
+};
 type MotPlace = { texte: string; x: number; y: number; debut: number };
 export type BlocPlace = { debut: number; fin: number; mots: MotPlace[] };
 
@@ -47,13 +53,16 @@ export const nettoyer = (t: string) =>
 
 let contexte: CanvasRenderingContext2D | null = null;
 // Largeur d'un mot avec l'approche (pas d'approche après la dernière lettre)
-const largeurMot = (texte: string) => {
+const mesurer = (texte: string, taille: number, approche: number) => {
   if (!contexte) contexte = document.createElement("canvas").getContext("2d");
   const ctx = contexte!;
-  ctx.font = `${POLICE_STYLE2.graisse} ${BLOC.taille}px "${POLICE_STYLE2.famille}"`;
+  ctx.font = `${POLICE_STYLE2.graisse} ${taille}px "${POLICE_STYLE2.famille}"`;
   ctx.letterSpacing = "0px";
-  return ctx.measureText(texte).width + BLOC.approche * ([...texte].length - 1);
+  return ctx.measureText(texte).width + approche * ([...texte].length - 1);
 };
+const largeurMot = (texte: string) => mesurer(texte, BLOC.taille, BLOC.approche);
+const largeurZigzag = (texte: string) =>
+  mesurer(texte, ZIGZAG.taille, ZIGZAG.approche);
 
 export const placerBlocs = (
   motsSource: MotSource[],
@@ -115,6 +124,72 @@ export const placerBlocs = (
       l.forEach((m, k) => {
         places.push({ texte: m.texte, x, y, debut: m.debut });
         x += ls[k] + espace;
+      });
+    });
+    return { debut: b[0][0].debut, fin, mots: places };
+  });
+};
+
+// Disposition C : une ligne par groupe de sous-titres (coupes du texte relu), une phrase par bloc,
+// 5 lignes au plus (blocs équilibrés), retraits en escalier irrégulier, écart entre deux mots = écart
+// minimal + pause réelle entre les mots (au rythme de la voix), plus un écart « posé » après le
+// premier mot d'une ligne sur deux. Une ligne qui dépasse la zone sûre perd d'abord son retrait.
+export const placerZigzag = (
+  motsSource: MotSource[],
+  duree: number,
+  fps: number,
+  largeur: (t: string) => number = largeurZigzag,
+): BlocPlace[] => {
+  const mots = motsSource
+    .map((m) => ({ ...m, texte: nettoyer(m.texte) }))
+    .filter((m) => m.texte.length > 0);
+  const Z = ZIGZAG;
+  type Mot = (typeof mots)[number];
+  const phrases: Mot[][][] = []; // phrase → lignes (groupes) → mots
+  let phrase: string | null = null;
+  let groupe: string | null = null;
+  for (const m of mots) {
+    if (m.phrase !== phrase) {
+      phrases.push([]);
+      phrase = m.phrase;
+      groupe = null;
+    }
+    const g = m.groupe ?? `${m.phrase}-${m.debut}`;
+    if (g !== groupe) phrases[phrases.length - 1].push([]);
+    groupe = g;
+    const lignes = phrases[phrases.length - 1];
+    lignes[lignes.length - 1].push(m);
+  }
+  const blocs: Mot[][][] = [];
+  for (const lignes of phrases) {
+    const n = Math.ceil(lignes.length / Z.lignesMax);
+    const taille = Math.ceil(lignes.length / n);
+    for (let i = 0; i < lignes.length; i += taille)
+      blocs.push(lignes.slice(i, i + taille));
+  }
+  return blocs.map((b, i) => {
+    const dernier = b[b.length - 1][b[b.length - 1].length - 1];
+    const suivant = i + 1 < blocs.length ? blocs[i + 1][0][0].debut : duree;
+    const fin = Math.min(suivant, duree, dernier.fin + BLOC.maintienApresDernierMot);
+    const places: MotPlace[] = [];
+    b.forEach((l, li) => {
+      const y = Z.ligneDeBase + li * Z.interligne;
+      const ls = l.map((m) => largeur(m.texte));
+      const ecarts = l.slice(1).map((m, k) => {
+        const pause = Math.max(0, (m.debut - l[k].fin) / fps);
+        let e = Z.espaceMin + pause * Z.espacePause;
+        if (k === 0 && li % 2 === 1) e = Math.max(e, Z.espaceRythme);
+        return Math.min(e, Z.espaceMax);
+      });
+      const total = ls.reduce((s, x) => s + x, 0) + ecarts.reduce((s, x) => s + x, 0);
+      let x = Math.min(Z.gauche + Z.decalages[li % Z.decalages.length], Z.droite - total);
+      x = Math.max(Z.gauche, x);
+      // trop large même sans retrait : on resserre les écarts
+      const exces = x + total - Z.droite;
+      const k = exces > 0 && ecarts.length ? exces / ecarts.length : 0;
+      l.forEach((m, j) => {
+        places.push({ texte: m.texte, x, y, debut: m.debut });
+        x += ls[j] + (j < ecarts.length ? Math.max(Z.espaceMin, ecarts[j] - k) : 0);
       });
     });
     return { debut: b[0][0].debut, fin, mots: places };
@@ -184,12 +259,18 @@ export const FiltreEncre: React.FC<{ id: string; seed: number }> = ({
   );
 };
 
-export const SousTitresBloc: React.FC<{ mots: MotSource[]; duree: number }> = ({
-  mots,
-  duree,
-}) => {
+export const SousTitresBloc: React.FC<{
+  mots: MotSource[];
+  duree: number;
+  fps?: number;
+  disposition?: "bloc" | "zigzag";
+}> = ({ mots, duree, fps = 25, disposition = "bloc" }) => {
   const frame = useCurrentFrame();
-  const blocs = useMemo(() => placerBlocs(mots, duree), [mots, duree]);
+  const zigzag = disposition === "zigzag";
+  const blocs = useMemo(
+    () => (zigzag ? placerZigzag(mots, duree, fps) : placerBlocs(mots, duree)),
+    [mots, duree, fps, zigzag],
+  );
   const bloc = blocs.find((b) => frame >= b.debut && frame < b.fin);
   if (!bloc) return null;
   return (
@@ -211,9 +292,12 @@ export const SousTitresBloc: React.FC<{ mots: MotSource[]; duree: number }> = ({
               y={m.y}
               fontFamily={POLICE_STYLE2.famille}
               fontWeight={POLICE_STYLE2.graisse}
-              fontSize={BLOC.taille}
+              fontSize={zigzag ? ZIGZAG.taille : BLOC.taille}
               fill="#FFFFFF"
-              style={{ letterSpacing: `${BLOC.approche}px`, whiteSpace: "pre" }}
+              style={{
+                letterSpacing: `${zigzag ? ZIGZAG.approche : BLOC.approche}px`,
+                whiteSpace: "pre",
+              }}
             >
               {m.texte}
             </text>

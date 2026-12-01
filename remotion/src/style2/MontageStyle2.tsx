@@ -70,7 +70,12 @@ export const MontageStyle2: React.FC<{ M: Montage; video: string }> = ({
         </AbsoluteFill>
       </AbsoluteFill>
       {/* au-dessus du grain de l'image : les lettres portent leur propre grain, adouci */}
-      <SousTitresBloc mots={M.mots} duree={M.duree} />
+      <SousTitresBloc
+        mots={M.mots}
+        duree={M.duree}
+        fps={M.fps}
+        disposition={"disposition" in M ? M.disposition : "bloc"}
+      />
     </PolicesStyle2>
   );
 };

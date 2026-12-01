@@ -15,3 +15,9 @@ Portée « toutes les vidéos » : à proposer comme règle en fin de vidéo, pu
 | Versions | Retours | Dont règles proposées | Dont règles acceptées |
 |---|---|---|---|
 | … | … | … | … |
+
+## Style 2, disposition C (2026-12-01)
+
+| # | Retour de Michaël (mot pour mot) | Ce qui a été fait (version) | Portée | Destination proposée |
+|---|---|---|---|---|
+| 1 | « Je préfère le C mais avec plus d'espace entre certains mots. Repart de la vidéo de base que je t'avais envoyée pour la création du style numéro deux afin d'avoir un exemple concret » (Telegram, 01/12 ~04h) | Style2_C_v01 : `"disposition": "zigzag"` (plan_style2_c.json), une ligne par groupe de sous-titres, retraits en escalier, écarts = pauses de la voix ; essai, rien validé | Style 2 (option) | Attente retour |

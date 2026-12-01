@@ -42,3 +42,20 @@ export const IMAGE = {
   luminosite: 0.86, // image -14 %
   grain: 7 / 255, // écart type du grain, sur toute l'image
 } as const;
+
+// Disposition C « zigzag » (essai du 2026-12-01, vidéo 6) : une ligne par groupe de sous-titres, lignes
+// décalées en escalier irrégulier, écarts entre mots variables (plus larges aux pauses).
+export const ZIGZAG = {
+  taille: 118,
+  approche: -9,
+  ligneDeBase: 350,
+  interligne: 150,
+  lignesMax: 5,
+  gauche: 110,
+  droite: 1000, // zone sûre : 1018
+  decalages: [0, 190, 60, 250, 20], // retrait de chaque ligne du bloc (px), cycle
+  espaceMin: 32,
+  espacePause: 520, // px d'écart en plus par seconde de pause entre deux mots
+  espaceMax: 170,
+  espaceRythme: 96, // écart mini après le 1er mot d'une ligne sur deux (écart « posé »)
+} as const;

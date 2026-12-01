@@ -40,6 +40,9 @@ export type Plan = {
   // 2026-11-29 : face cam seul, sous-titres en bloc justifié, texture encre ; src/style2). En style 2,
   // accroche, cadrages, séquences et sons sont ignorés (ni hook, ni zoom, ni bruitage, ni musique).
   style?: 1 | 2;
+  // Style 2 : disposition des sous-titres, "bloc" (justifié, défaut validé) ou "zigzag" (disposition C,
+  // lignes courtes décalées, écarts variables, essai du 2026-12-01)
+  disposition?: "bloc" | "zigzag";
   // Direction artistique : "charte" (jaune et Gilroy, par défaut : vidéos 1 à 3) ou "rouge" (nouvelle
   // DA, DA MIKHA/DECISIONS.md : titre en bloc derrière la tête, Thunder, fond rouge grainé)
   da?: "charte" | "rouge";
@@ -216,6 +219,7 @@ export const creerMontage = ({
   if (plan.style === 2) {
     return {
       style: 2 as const,
+      disposition: plan.disposition ?? ("bloc" as "bloc" | "zigzag"),
       clicVolume: 0,
       rouge: false,
       fps,
